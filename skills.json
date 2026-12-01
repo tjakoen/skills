@@ -26,7 +26,7 @@
     {
       "name": "brief",
       "title": "BRIEF.md — a run talks to the person, not about the work",
-      "description": "The shape of anything a run says to Tjakoen instead of to the code - the ask first, every step a runnable one carrying its prompt, a link to whatever is running, bullets for detail, a table or a figure when the data has a shape, and the words he already uses. One shape on every harness and every surface.",
+      "description": "The shape of anything a run says to Tjakoen instead of to the code - the ask first, every step a runnable one carrying its prompt, a link to whatever is running, bullets for detail, a table or a figure when the data has a shape, the words he already uses, and a closing line on whether the session can be archived. One shape on every harness and every surface.",
       "path": "skills/brief/SKILL.md"
     },
     {
