@@ -50,6 +50,7 @@ two rows both look right, load the one whose rule you are about to break.
 | Create or finish anything in `content/notes` | [`NOTE-STANDARD`](NOTE-STANDARD.md) | Frontmatter, share block, figure, footer |
 | Draw a chart, diagram, flow or timeline | [`FIGURES`](FIGURES.md) | The two scaffolds, the palette, the accessible name |
 | Write or restyle a README | [`README-STANDARD`](README-STANDARD.md) | Badges, made-with, footer |
+| Build a change with its tests, or write tests for existing code | [`BUILD-TEST`](BUILD-TEST.md) | Test first, the gates, the real counts |
 | Write a commit message | [`COMMIT-STANDARD`](COMMIT-STANDARD.md) | Gitmoji, imperative title, bullet body |
 | Write a review tour for a rendered change | [`TOUR-STANDARD`](TOUR-STANDARD.md) | Which surfaces become steps, what a verify line says |
 | Improve a prompt, or edit an instruction file | [`PROMPT`](PROMPT.md) | The five checks, and the debt rules |
@@ -60,6 +61,7 @@ two rows both look right, load the one whose rule you are about to break.
 |---|---|---|
 | Run an audit, a health check, a quality sweep | [`AUDIT-STANDARD`](AUDIT-STANDARD.md) | The nine dimensions, severity, fan-out, the report |
 | Check whether a repo is still wired into the standards | [`CONFORMANCE`](CONFORMANCE.md) | The pass that asks whether the loop actually runs |
+| Change a standard's when line, or check that the lines still match their files | [`WHEN-CHECK`](WHEN-CHECK.md) | What the tests prove about the line and the second-reader pass that ranks the ones that drifted |
 | Create a skill, or measure one | `skill-creator` (harness built-in) | How a skill is shaped, tested and scored |
 | Learn a technique by practising it | `doubt-driven-development` (external) | Argue the design before writing it |
 | Ship in small vertical slices | `incremental-implementation` (external) | One working seam at a time |

@@ -30,6 +30,12 @@
       "path": "skills/brief/SKILL.md"
     },
     {
+      "name": "build-test",
+      "title": "BUILD-TEST.md — build a change together with its tests",
+      "description": "The order of work for building a change with its tests in a repo that already has a test runner - learn how the repo tests, test first when the shape is known, run every gate, and report the real counts.",
+      "path": "skills/build-test/SKILL.md"
+    },
+    {
       "name": "claude-starter",
       "title": "CLAUDE.starter.md — the new-repo starter template",
       "description": "The template every new repo copies to wire itself into these standards from day one - reference them, don't fork them.",
@@ -172,6 +178,12 @@
       "title": "VOICE.md: voice and tone",
       "description": "The standard for anything published in Tjakoen's name - cadence, the machine-tells to avoid, the honesty clause, and what a reader meets first.",
       "path": "skills/voice/SKILL.md"
+    },
+    {
+      "name": "when-check",
+      "title": "WHEN-CHECK.md — the check on a standard's when line",
+      "description": "How the when line that decides whether an agent opens a standard is held to the folder by the tests, and how a second reader ranks the lines that no longer match their file.",
+      "path": "skills/when-check/SKILL.md"
     },
     {
       "name": "which-skill",
